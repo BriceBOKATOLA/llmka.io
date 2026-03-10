@@ -1,0 +1,57 @@
+ /* 
+ Stules page 404 / LAMUKA / Rodson_desu
+ */
+ body {
+            background: #000;
+            color: #fff;
+            font-family: 'Oswald', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .content {
+            text-align: center;
+            border: 1px solid #c5a059;
+            padding: 40px;
+            background: rgba(197, 160, 89, 0.05);
+            max-width: 80%;
+        }
+        h1 {
+            font-size: clamp(4rem, 15vw, 8rem);
+            color: #c5a059;
+            margin: 0;
+            line-height: 1;
+        }
+        p {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin: 20px 0;
+        }
+        .timer-box {
+            font-size: 0.9rem;
+            color: #888;
+        }
+        #seconds {
+            color: #c5a059;
+            font-weight: bold;
+        }
+        /* btn  */
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 30px;
+            border: 1px solid #c5a059;
+            color: #c5a059;
+            text-decoration: none;
+            transition: 0.3s;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+        .btn:hover {
+            background: #c5a059;
+            color: #000;
+        }

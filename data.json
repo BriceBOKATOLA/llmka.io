@@ -1,0 +1,20 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "LUMUKA : L'ÉVEIL",
+      "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600",
+      "summary": "Un voyage initiatique au cœur du cinéma africain moderne, explorant les frontières entre rêve et réalité.",
+      "director": "Adama Diallo",
+      "cast": ["https://i.pravatar.cc/100?img=11", "https://i.pravatar.cc/100?img=32"]
+    },
+    {
+      "id": 2,
+      "title": "SILENCE",
+      "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=600",
+      "summary": "Une œuvre contemplative sur l'importance du vide et de l'écoute dans un monde saturé de bruit.",
+      "director": "Fatou Niaye",
+      "cast": ["https://i.pravatar.cc/100?img=5", "https://i.pravatar.cc/100?img=12"]
+    }
+  ]
+}

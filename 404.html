@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Introuvable | LAMUKA</title>
+    <meta http-equiv="refresh" content="5;url=index.html">
+    <link rel="stylesheet" href="assets/css/styl.css">
+    
+</head>
+<body>
+
+    <div class="content">
+        <h1>404</h1>
+        <p>Cette page n'existe pas ou a été déplacée.</p>
+        <div class="timer-box">
+            Redirection automatique dans <span id="seconds">5</span> secondes...
+        </div>
+        <a href="https://lamuka.fr/" class="btn">RETOUR À L'ACCUEIL</a>
+    </div>
+
+    <script>
+        let count = 5;
+        const countdownElement = document.getElementById('seconds');
+        
+        const timer = setInterval(() => {
+            count--;
+            countdownElement.textContent = count;
+            if (count <= 0) clearInterval(timer);
+        }, 1000);
+    </script>
+</body>
+</html>

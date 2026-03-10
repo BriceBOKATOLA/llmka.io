@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAMUKA | L'éveil du Cinéma</title>
+    <link rel="icon" type="image/x-icon" href="logo.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;700&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <img src="logo.png" alt="Logo LAMUKA" class="site-logo">
+
+    <div class="audio-control" onclick="toggleMute()">
+        <span id="mute-icon">🔊</span>
+    </div>
+
+    <audio id="sound-hover" src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"></audio>
+    <audio id="sound-click" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+
+    <main class="home-grid">
+        <section class="panel prod" onclick="openSection('production')">
+            <div class="overlay"></div>
+            <div class="label">
+                <h2>PRODUCTION & DISTRIBUTION</h2>
+                <p>L'excellence du récit</p>
+            </div>
+        </section>
+
+        <section class="panel premieres" onclick="openSection('premieres')">
+            <div class="overlay"></div>
+            <div class="label">
+                <h2>AVANT-PREMIÈRES</h2>
+                <p>L'éveil des sens</p>
+            </div>
+        </section>
+
+        <section class="panel concierge" onclick="openSection('conciergerie')">
+            <div class="overlay"></div>
+            <div class="label">
+                <h2>CONCIERGERIE</h2>
+                <p>Service exclusif</p>
+            </div>
+        </section>
+
+        <section class="panel actors" onclick="openSection('about')">
+            <div class="overlay"></div>
+            <div class="label">
+                <h2>À PROPOS</h2>
+                <p>Tout savour sur Lamuka</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="viewer" class="viewer">
+        <button class="close-btn" onclick="closeSection()">FERMER ✕</button>
+        <div id="viewer-content" class="viewer-content"></div>
+    </div>
+
+
+    <script src="assets/js/script.js"></script>
+    <!-- securité  -->
+    <script src="assets/js/security.js"></script>
+</body>
+</html>
