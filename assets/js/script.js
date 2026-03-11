@@ -94,7 +94,7 @@ const conciergeDetails = {
 
 
 // AFFICHER LE CONTENU DE PRODUCTION (Tout votre contenu actuel)
-function openSubProduction() {
+function openSubDistribution() {
     play('click');
     const innerContainer = document.getElementById('section-inner-content');
     innerContainer.innerHTML = `
@@ -123,7 +123,7 @@ function openSubProduction() {
 
 
 // AFFICHER LE CONTENU DE DISTRIBUTION
-function openSubDistribution() {
+function openSubProduction() {
     play('click');
     const innerContainer = document.getElementById('section-inner-content');
     innerContainer.innerHTML = `
@@ -152,7 +152,7 @@ const sections = {
        <div class="info-section animate-in">
                 <div class="split-choice-container" style="display: flex; gap: 20px; height: 60vh; margin-top: 30px;">
                     
-                    <div class="choice-card" onclick="openSubProduction()" style="flex: 1; position: relative; cursor: pointer; overflow: hidden; border: 1px solid #333; transition: 0.5s;">
+                    <div class="choice-card" onclick="openSubDistribution()" style="flex: 1; position: relative; cursor: pointer; overflow: hidden; border: 1px solid #333; transition: 0.5s;">
                         <img src="assets/img/production.jpg" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9; transition: 0.5s;" class="choice-img">
                         <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(0,0,0,0.4);">
                             <h3 style="font-family: 'Oswald'; font-size: 2rem; color: #c59359; letter-spacing: 3px;">PRODUCTION</h3>
@@ -160,7 +160,7 @@ const sections = {
                         </div>
                     </div>
 
-                    <div class="choice-card" onclick="openSubDistribution()" style="flex: 1; position: relative; cursor: pointer; overflow: hidden; border: 1px solid #333; transition: 0.5s;">
+                    <div class="choice-card" onclick="openSubProduction()" style="flex: 1; position: relative; cursor: pointer; overflow: hidden; border: 1px solid #333; transition: 0.5s;">
                         <img src="assets/img/distribution.jpg" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9; transition: 0.5s;" class="choice-img">
                         <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(0,0,0,0.4);">
                             <h3 style="font-family: 'Oswald'; font-size: 2rem; color: #c5a059; letter-spacing: 3px;">DISTRIBUTION</h3>
